@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign in · Aldervale Bank</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/css/styles.css">
+    <script type="module" src="/js/auth.js"></script>
+</head>
+<body class="auth-page">
+<aside class="auth-intro">
+    <p class="brand"><img src="/favicon.svg" alt="" width="32" height="32"> Aldervale Bank</p>
+    <div>
+        <h1>Your money, clearly organized.</h1>
+        <p>Hold several accounts, send money in seconds and see where every month goes.</p>
+    </div>
+    <p class="auth-note">Portfolio project. All customers, accounts and money are simulated.</p>
+</aside>
+<main class="auth-main">
+    <section id="login-panel" class="auth-panel">
+        <h2>Sign in</h2>
+        <p class="muted">Welcome back. Enter your details to continue.</p>
+        <form id="login-form" class="form" novalidate>
+            <p class="form-error" role="alert" hidden></p>
+            <label class="field">
+                <span>Email</span>
+                <input name="email" type="email" autocomplete="username" required>
+            </label>
+            <label class="field">
+                <span>Password</span>
+                <input name="password" type="password" autocomplete="current-password" required>
+            </label>
+            <button class="button primary" type="submit">Sign in</button>
+        </form>
+        <p class="auth-switch">New here? <a href="#register">Create a profile</a></p>
+        <div class="demo-box">
+            <p>Explore with a demo profile</p>
+            <div class="button-row">
+                <button type="button" class="button" data-demo="customer">Customer</button>
+                <button type="button" class="button" data-demo="admin">Administrator</button>
+            </div>
+        </div>
+    </section>
+    <section id="register-panel" class="auth-panel" hidden>
+        <h2>Create your profile</h2>
+        <p class="muted">Please use made-up details. This is a simulation.</p>
+        <form id="register-form" class="form" novalidate>
+            <p class="form-error" role="alert" hidden></p>
+            <label class="field">
+                <span>Full name</span>
+                <input name="fullName" autocomplete="name" maxlength="80" required>
+            </label>
+            <label class="field">
+                <span>Email</span>
+                <input name="email" type="email" autocomplete="username" maxlength="120" required>
+            </label>
+            <label class="field">
+                <span>Password</span>
+                <input name="password" type="password" autocomplete="new-password" maxlength="72" required>
+                <small>At least 8 characters with a letter and a number</small>
+            </label>
+            <button class="button primary" type="submit">Create profile</button>
+        </form>
+        <p class="auth-switch">Already registered? <a href="#login">Sign in</a></p>
+    </section>
+</main>
+</body>
+</html>
